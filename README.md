@@ -16,3 +16,8 @@ Abra `index.html` em um navegador. A prancha de apresentação está em `arte/pr
 ## Limites da prévia
 
 Esta não é uma loja virtual nem catálogo sincronizado ao estoque. Fotos, produtos e referências servem para demonstração; confirmar autorização de uso, modelos, disponibilidade, valores e detalhes antes de tornar a página oficial. Não inclui pagamento, estoque ou administração real.
+
+## Publicação
+- Vitrine: https://oluisvi.github.io/gil-relogios-conceito/
+- Prancha PNG: https://oluisvi.github.io/gil-relogios-conceito/arte/prancha.png
+- Prancha navegável: https://oluisvi.github.io/gil-relogios-conceito/arte/prancha.html
